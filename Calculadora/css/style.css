@@ -1,0 +1,73 @@
+/* Título */
+h1 {
+  text-align: center;
+  font-family: "Share Tech Mono", monospace;
+  margin: 20px 0;
+  color: #288ef5;
+}
+
+/* Caixa principal da calculadora */
+#calculator {
+  background: #1c4670;
+  text-align: center;
+  width: 100%;
+  max-width: 450px;
+  display: block;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 30px auto;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+  color: #0400db;
+}
+
+/* Área do display/resultados */
+#display {
+  background: #ccc;
+  text-align: center;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 15px 0;
+  font-family: "Share Tech Mono", monospace;
+  color: #000;
+}
+
+#results {
+  text-align: right;
+  min-height: 80px;
+  font-size: 24px;
+  padding: 15px;
+  word-wrap: break-word;
+}
+
+/* Área do teclado */
+#keyboard {
+  margin: 15px 0;
+}
+
+/* Botões */
+button {
+  width: 100px;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Inputs */
+input[type="number"],
+select {
+  font-family: "Share Tech Mono", monospace;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* Fundo da página */
+body {
+  background: #f2f2f2;
+  font-family: Arial, sans-serif;
+}
